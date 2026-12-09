@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Funngro for Teens | Earn Money by Working with Brands</title>
+  <meta name="description" content="Join young Indians earning with real brands through freelance projects, internships, and flexible remote work." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="index.html" class="logo" aria-label="Funngro home">Funn<span>gro</span></a>
+      <button class="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav aria-label="Primary navigation">
+        <a href="index.html" class="active">For Teens</a>
+        <a href="company.html">For Companies</a>
+        <a href="#apply" class="btn btn-primary">Start earning</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-decor" aria-hidden="true">
+        <svg class="dotted-arrow" viewBox="0 0 220 130" fill="none">
+          <path d="M8 106C65 13 140 10 197 63" />
+          <path class="arrow-head" d="m177 58 22 6-5-22" />
+        </svg>
+        <span class="sparkle sparkle-one">✳</span>
+        <span class="sparkle sparkle-two">✦</span>
+        <span class="orbit-dot"></span>
+      </div>
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <span class="badge">Featured on Shark Tank India</span>
+          <h1>Turn your skills into <span>real earnings.</span></h1>
+          <p>Work with real Indian brands, build your portfolio, and get paid directly through UPI. Choose projects that fit your interests and schedule.</p>
+          <div class="hero-actions">
+            <a href="#apply" class="btn btn-primary">Join as a Teenlancer</a>
+            <a href="#how-it-works" class="btn btn-outline">Explore projects</a>
+          </div>
+        </div>
+
+        <div class="hero-panel reveal">
+          <span class="float-tag float-tag-top">Your next big thing ↗</span>
+          <div class="earning-card">
+            <div class="earning-head">
+              <span>May earnings</span>
+              <span class="live-pill">Live projects</span>
+            </div>
+            <div class="earn-total">
+              <small>Available to withdraw</small>
+              <strong>₹12,450</strong>
+              <div class="earn-chart" aria-label="Earnings chart">
+                <i style="--h:32%"></i><i style="--h:48%"></i><i style="--h:38%"></i>
+                <i style="--h:62%"></i><i style="--h:54%"></i><i style="--h:78%"></i>
+                <i style="--h:68%"></i><i style="--h:92%"></i>
+              </div>
+            </div>
+            <div class="project-row">
+              <div class="project-icon">UI</div>
+              <div class="project-copy">
+                <strong>Social Media Design</strong>
+                <span>For a D2C brand · ₹4,500</span>
+              </div>
+              <div class="project-status">Paid</div>
+            </div>
+          </div>
+          <span class="float-tag float-tag-bottom">Create • Learn • Earn</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="brands-strip" aria-label="Featured brands">
+      <div class="container brands-inner">
+        <p class="brands-label">Trusted by growing brands</p>
+        <div class="brand-pills">
+          <span>ICICI</span><span>Paytm</span><span>CarDekho</span>
+          <span>Kotak</span><span>Nielsen</span><span>Lifelong</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="how-it-works" class="section">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="eyebrow">How it works</span>
+          <h2 class="section-title">Start small. Learn fast. Earn more.</h2>
+          <p>Three simple steps from your first signup to your next paid project.</p>
+        </div>
+        <div class="card-grid">
+          <article class="card reveal">
+            <div class="card-number">01</div>
+            <h3>Build your profile</h3>
+            <p>Sign up, verify your details, and showcase the skills you want to grow.</p>
+          </article>
+          <article class="card reveal">
+            <div class="card-number">02</div>
+            <h3>Choose a project</h3>
+            <p>Explore live briefs in design, marketing, research, content, and technology.</p>
+          </article>
+          <article class="card reveal">
+            <div class="card-number">03</div>
+            <h3>Deliver and get paid</h3>
+            <p>Complete the work, build your portfolio, and receive payments through UPI.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="apply" class="section cta-section">
+      <div class="container cta-box reveal">
+        <div>
+          <span class="eyebrow">Start today</span>
+          <h2>Ready for your first project?</h2>
+          <p>Join a community of 70 lakh+ young Indian professionals.</p>
+        </div>
+        <form class="apply-form" onsubmit="event.preventDefault(); this.reset(); alert('Thanks! You are ready to join Funngro.');">
+          <input type="text" placeholder="Full name" required aria-label="Full name" />
+          <input type="email" placeholder="Email address" required aria-label="Email address" />
+          <select required aria-label="Area of interest">
+            <option value="">Choose your interest</option>
+            <option>Website & app design</option>
+            <option>Social media</option>
+            <option>Research & testing</option>
+            <option>Video & content</option>
+          </select>
+          <button type="submit" class="btn btn-primary">Join free</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <strong>Funn<span style="color: var(--green)">gro</span></strong>
+      <p>&copy; 2026 Wishbanc Technologies. All rights reserved.</p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

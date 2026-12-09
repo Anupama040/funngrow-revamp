@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Funngro for Companies | Hire Youth Talent</title>
+  <meta name="description" content="Hire verified young talent for marketing, design, research, content, and technology projects." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="index.html" class="logo" aria-label="Funngro home">Funn<span>gro</span></a>
+      <button class="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav aria-label="Primary navigation">
+        <a href="index.html">For Teens</a>
+        <a href="company.html" class="active">For Companies</a>
+        <a href="#contact" class="btn btn-primary">Hire talent</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-decor" aria-hidden="true">
+        <svg class="dotted-arrow" viewBox="0 0 220 130" fill="none">
+          <path d="M8 106C65 13 140 10 197 63" />
+          <path class="arrow-head" d="m177 58 22 6-5-22" />
+        </svg>
+        <span class="sparkle sparkle-one">✳</span>
+        <span class="sparkle sparkle-two">✦</span>
+        <span class="orbit-dot"></span>
+      </div>
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <span class="badge">5,000+ brands already hiring</span>
+          <h1>Fresh ideas. Fast work. <span>Real impact.</span></h1>
+          <p>Connect with verified youth talent for marketing, design, research, content, and technology projects—without traditional agency overhead.</p>
+          <div class="hero-actions">
+            <a href="#contact" class="btn btn-primary">Post a requirement</a>
+            <a href="#benefits" class="btn btn-outline">Explore benefits</a>
+          </div>
+        </div>
+
+        <div class="hero-panel reveal">
+          <span class="float-tag float-tag-top">Big ideas, meet big energy ↗</span>
+          <div class="earning-card">
+            <div class="earning-head">
+              <span>Campaign workspace</span>
+              <span class="live-pill">Project live</span>
+            </div>
+            <div class="earn-total">
+              <small>Project progress</small>
+              <strong>84%</strong>
+              <div class="earn-chart" aria-label="Project progress chart">
+                <i style="--h:28%"></i><i style="--h:42%"></i><i style="--h:55%"></i>
+                <i style="--h:48%"></i><i style="--h:68%"></i><i style="--h:72%"></i>
+                <i style="--h:88%"></i><i style="--h:84%"></i>
+              </div>
+            </div>
+            <div class="project-row">
+              <div class="project-icon">UX</div>
+              <div class="project-copy">
+                <strong>Website refresh</strong>
+                <span>3 creators · 5 days left</span>
+              </div>
+              <div class="project-status">On track</div>
+            </div>
+          </div>
+          <span class="float-tag float-tag-bottom">Fresh talent • Real impact</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="brands-strip" aria-label="Popular project categories">
+      <div class="container brands-inner">
+        <p class="brands-label">Popular project categories</p>
+        <div class="brand-pills">
+          <span>Social media</span><span>Website design</span><span>Market research</span>
+          <span>Video content</span><span>App testing</span><span>Brand promotion</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="benefits" class="section">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="eyebrow">Built for speed</span>
+          <h2 class="section-title">A smarter way to get work done.</h2>
+          <p>Move from brief to delivery with focused, scalable project teams.</p>
+        </div>
+        <div class="card-grid">
+          <article class="card reveal">
+            <div class="card-number">01</div>
+            <h3>Find the right talent</h3>
+            <p>Match projects with skills, experience, location, and the right team size.</p>
+          </article>
+          <article class="card reveal">
+            <div class="card-number">02</div>
+            <h3>Launch in days</h3>
+            <p>Share a clear brief, set milestones, and start productive work quickly.</p>
+          </article>
+          <article class="card reveal">
+            <div class="card-number">03</div>
+            <h3>Track every outcome</h3>
+            <p>Review progress, approve work, and build repeat collaborations with top talent.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section cta-section">
+      <div class="container cta-box reveal">
+        <div>
+          <span class="eyebrow">Post a project</span>
+          <h2>Turn your next idea into progress.</h2>
+          <p>Tell us what you need and find the right young professionals.</p>
+        </div>
+        <form class="apply-form" onsubmit="event.preventDefault(); this.reset(); alert('Thanks! Our team will help you post the project.');">
+          <input type="text" placeholder="Company name" required aria-label="Company name" />
+          <input type="email" placeholder="Work email" required aria-label="Work email" />
+          <select required aria-label="Project category">
+            <option value="">Choose project type</option>
+            <option>Marketing & social media</option>
+            <option>Design & development</option>
+            <option>Research & testing</option>
+            <option>Content & video</option>
+          </select>
+          <button type="submit" class="btn btn-primary">Get started</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <strong>Funn<span style="color: var(--green)">gro</span></strong>
+      <p>&copy; 2026 Wishbanc Technologies. All rights reserved.</p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
